@@ -1,0 +1,11 @@
+order_id,dish,category,price,quantity
+101,Margherita Pizza,Pizza,180.0,2
+101,Cola Zero,Drinks,45.0,2
+102,Caesar Salad,Salads,145.5,1
+102,Garlic Bread,Sides,75.0,1
+103,Pepperoni Pizza,Pizza,210.0,1
+103,Espresso,Drinks,55.0,3
+104,Tiramisu,Desserts,120.0,2
+105,Broken Dish,Pizza,-50.0,1
+106,Bad Qty,Drinks,60.0,abc
+107,Greek Salad,Salads,150.0,2
